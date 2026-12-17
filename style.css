@@ -1,0 +1,16 @@
+h1 {
+    color: red;
+    font-size: 80px;
+}
+body {
+    background-color: lightblue;
+}
+.pizza {
+    color: green;
+}
+.burger {
+    color: pink;
+}
+.borsh {
+    color: orange;
+}
