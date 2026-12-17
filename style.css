@@ -19,3 +19,9 @@ body {
 h2 {
     color: darkblue;
 }
+.pizza, .burger, .borsh {
+    font-size: 30px;
+}
+ul li {
+    color: darkgreen;
+}
