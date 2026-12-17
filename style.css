@@ -1,9 +1,11 @@
 h1 {
     color: red;
     font-size: 80px;
+    text-align: center;
 }
 body {
     background-color: lightblue;
+    font-family: Arial, sans-serif;
 }
 .pizza {
     color: green;
